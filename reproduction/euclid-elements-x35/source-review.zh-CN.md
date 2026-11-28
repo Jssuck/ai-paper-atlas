@@ -1,0 +1,9 @@
+# X.35 原典核查
+
+- [Heath 1908，第 III 卷印页 80–82 正文](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/035/)与[印页 82–83 评注](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/035/commentary.html)。正文从 X.32 末尾取两条仅平方公度的中项线；它们的矩形中项，补差方边与较大线按长度不公度。「照上条作」承接 X.34 的半分、VI.28 亏方贴附与半圆垂线。X.18 及 X.11 保证输出两线的平方不公度；III.31 与 I.47 把平方和认作中项斜边的平方。沿用独立投影引理，半辅助线与高同长，两直角边的矩形等于输入矩形的一半。另由 X.13 把辅助线与斜边的长度不公度传给半辅助线，再按 X.11 换成平方和与矩形的面积不公度。这最后一步不是由「两块都是中项」推出的。
+- [Clay 希英对照](https://www.claymath.org/library/historical/euclid/files/elem.10.35.html)的正文希文到最后总结，英语写到证明两面积不公度为止，未再重复总括。希文高足作 Ζ，英译作 F。[Joyce 正文](https://mathcs.clarku.edu/~djoyce/elements/bookX/propX35.html)保留结论和证毕，但首处注标 X.31 末尾。X.31 的矩形有理，不符合本条的中项输入；Heath、Fitzpatrick 和 Clay 的 X.32 指向符合要求的末尾分支。Joyce 把投影引理排在 X.33 页开头，因此它的引理链接与 Fitzpatrick 的 X.32 后附引理实指同一几何内容。
+- Heath 的半面积推理旁标 X.32 的附段，Clay 英文相同，Joyce 也标 X.32 的附段。X.32 正文末尾是更换补差条件的构造，紧跟的独立引理处理投影，不是中项面积在公度关系下的封闭性。[X.23 第一附段](https://mathcs.clarku.edu/~djoyce/elements/bookX/propX23.html)才给出适用的一般规则；X.33 明确如此应用。Fitzpatrick 在这一半面积推理旁未列该条编号。本条主证可用 X.23 附段衔接，无须假定有另一个 X.32 附段。
+- [Fitzpatrick 希英本印页 320–321](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf#page=320)在 p. 321 结束英文证明并给长度脚注。其 † 将两条直角边写为当前斜边 AB 的倍数，但所给系数另乘 k′^(1/4)，系数平方之和是 √k′，并非 I.47 要求的 1。参看 X.32 末下的脚注，k′^(1/4) 是从前一构造的有理线 A 变到当前中项斜边的倍数；以当前斜边归一应去掉此因子。Heath 评注以此前尺度 ρ 表示长度，保留折算因子。此问题属于现代脚注，不能据此改动古证。
+- [X.41](https://mathcs.clarku.edu/~djoyce/elements/bookX/propX41.html)和 [X.78](https://mathcs.clarku.edu/~djoyce/elements/bookX/propX78.html)正文都标明 X.35 为所用两线类型。前者求和，后者作较大边减较小边，并以双倍矩形陈述。乘以 2 不改变该面积的中项性或它与平方和的公度状态。这里只查对依赖，不重建这两条后续论证。
+
+独立代数校核：设斜边长 H、辅助线长 L，0<L<H。令 k=(L/H)²，则平方和 S=H²，矩形 P=HL/2，面积比 S/P=2/√k；输出两边平方的比为 (1+√(1−k))/(1−√(1−k)) 或其倒数。前一个比是否有理由 k 决定，后一个比则由 1−k 决定。若预先用同一参考平方归一并指定两个中项面积 S=√s、P=√p，则正边且平方不公度、面积又彼此不公度的判据是 0<4p<s，并且 k=4p/s 与 1−k 均非有理平方。这个反推是现代教学说明。
