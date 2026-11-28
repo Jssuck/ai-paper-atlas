@@ -1,0 +1,13 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+(2, 3) Witness(square_sum_squared=Fraction(32, 1), double_rectangle_squared=Fraction(24, 1), width_squares=(Fraction(32, 1), Fraction(24, 1), Fraction(8, 1)), octic_coefficients=(Fraction(1, 1), Fraction(-112, 1), Fraction(64, 1)))
+(Fraction(2, 3), Fraction(5, 2), Fraction(4, 7)) Witness(square_sum_squared=Fraction(49, 6), double_rectangle_squared=Fraction(20, 3), width_squares=(Fraction(343, 24), Fraction(35, 3), Fraction(21, 8)), octic_coefficients=(Fraction(1, 1), Fraction(-89, 3), Fraction(9, 4)))
+code cell 2
+(4, 3) a must be a rational nonsquare
+(2, 4) k must be a rational nonsquare
+(2, 2) a*k must be a rational nonsquare
+code cell 3
+Grid: 4096; accepted=2392; rejected=1704
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
