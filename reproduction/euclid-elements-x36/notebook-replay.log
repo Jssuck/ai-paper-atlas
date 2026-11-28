@@ -1,0 +1,11 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+a=2, b=3: Witness(constant=Fraction(5, 1), radicand=Fraction(24, 1), quartic_even_coefficients=(Fraction(1, 1), Fraction(-10, 1), Fraction(1, 1)))
+a=2/3, b=8/5: Witness(constant=Fraction(34, 15), radicand=Fraction(64, 15), quartic_even_coefficients=(Fraction(1, 1), Fraction(-68, 15), Fraction(196, 225)))
+code cell 2
+inputs must be incommensurable in length
+code cell 3
+Grid: 4096 ordered pairs; accepted=3916; square controls=180
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
