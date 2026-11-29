@@ -1,0 +1,13 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+Witness(larger_input_squared=Fraction(36, 5), component_fourths=(Fraction(1, 5), Fraction(5, 1)), smaller_over_larger_squared=Fraction(1, 5), component_rectangle=Fraction(1, 1))
+twice component rectangle: 2
+Witness(larger_input_squared=Fraction(3, 1), component_fourths=(Fraction(3, 16), Fraction(27, 16)), smaller_over_larger_squared=Fraction(1, 3), component_rectangle=Fraction(3, 4))
+twice component rectangle: 3/2
+code cell 2
+input components must be length-incommensurable
+code cell 3
+Grid: 2016 integer representatives; constructed=1962; excluded=54
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
