@@ -1,0 +1,15 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+(6, 3) Witness(kind='X.41', fourth_center=Fraction(9, 1), fourth_radical_squared=Fraction(72, 1), octic_coefficients=(Fraction(1, 1), Fraction(-18, 1), Fraction(9, 1)))
+(32, 24) Witness(kind='X.38', fourth_center=Fraction(56, 1), fourth_radical_squared=Fraction(3072, 1), octic_coefficients=(Fraction(1, 1), Fraction(-112, 1), Fraction(64, 1)))
+(8, 2) E, F and F/E must be rational nonsquares
+code cell 2
+7 5 8
+5 7 -8
+7 3 0
+code cell 3
+Area grid: 2016; X.41=1486; X.38=24; rejected=506
+Cut grid: 5455 ordered internal-cut pairs
+Tests run: 2; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
