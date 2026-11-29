@@ -61,8 +61,7 @@ $$
 
 $$
 a,b=\frac{S\pm\sqrt{\Delta}}{2},\qquad
-\{x,y\}=\left\{u\sqrt{\frac{S+\sqrt{\Delta}}{2}},
-              u\sqrt{\frac{S-\sqrt{\Delta}}{2}}\right\}.
+x=u\sqrt{\frac{S+\sqrt{\Delta}}{2}},\qquad y=u\sqrt{\frac{S-\sqrt{\Delta}}{2}}.
 $$
 
 只要 $`0<F<S^2`$ 且 $`S>0`$，这里两根都正。若 $`\Delta`$ 是有理数平方，两平方 $`a,b`$ 都有理，故其比有理；反之，若 $`a/b=q`$ 为有理数，则 $`b=S/(1+q)`$、$`a=qb`$ 都有理，推出 $`\sqrt{\Delta}=a-b`$ 有理。这样从一个给定的精确记录出发，$`F`$ 和 $`\Delta`$ 都为正的有理非平方，才恢复出 X.39 的段长。重构后还要代回正根：$`2\sqrt{ab}=\sqrt F`$，因此 $`(\sqrt a+\sqrt b)^2=S+\sqrt F`$，没有借平方偷换到减号。
