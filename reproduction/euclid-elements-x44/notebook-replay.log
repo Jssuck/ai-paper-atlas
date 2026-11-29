@@ -1,0 +1,10 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+56 3072 Witness(area_squares=(Fraction(32, 1), Fraction(24, 1)), component_fourths=(Fraction(2, 1), Fraction(18, 1)), width_squares=(Fraction(48, 1), Fraction(36, 1)))
+code cell 2
+E(E−F) must be a rational square
+code cell 3
+Grid: 2016; X.44=24; X.41 controls=1486; outside=506
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.

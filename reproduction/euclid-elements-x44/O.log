@@ -1,0 +1,11 @@
+Python 3.12.14
+python3 -B -O -m unittest -v
+test_controls (test_ratio_witness.TestX44.test_controls) ... ok
+test_examples (test_ratio_witness.TestX44.test_examples) ... ok
+test_grid (test_ratio_witness.TestX44.test_grid) ... Grid: 2016; X.44=24; X.41 controls=1486; outside=506
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.024s
+
+OK
