@@ -1,0 +1,12 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+1 2 Witness(kind='X.40', radicand=Fraction(2, 1), sum_square_offset=Fraction(1, 1), difference_square_offset=Fraction(-1, 1), sum_quartic=(Fraction(1, 1), Fraction(-2, 1), Fraction(-1, 1)), difference_quartic=(Fraction(1, 1), Fraction(2, 1), Fraction(-1, 1)))
+4 18 Witness(kind='X.37', radicand=Fraction(18, 1), sum_square_offset=Fraction(4, 1), difference_square_offset=Fraction(-4, 1), sum_quartic=(Fraction(1, 1), Fraction(-8, 1), Fraction(-2, 1)), difference_quartic=(Fraction(1, 1), Fraction(8, 1), Fraction(-2, 1)))
+1/3 2/9 Witness(kind='X.40', radicand=Fraction(2, 9), sum_square_offset=Fraction(1, 3), difference_square_offset=Fraction(-1, 3), sum_quartic=(Fraction(1, 1), Fraction(-2, 3), Fraction(-1, 9)), difference_quartic=(Fraction(1, 1), Fraction(2, 3), Fraction(-1, 9)))
+code cell 2
+e must not be a rational square
+code cell 3
+Grid: 308; X.40=276; X.37=4; rejected=28
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
