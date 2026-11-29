@@ -1,0 +1,12 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+4 18 Witness(rectangle=Fraction(2, 1), smaller_over_larger_squared=Fraction(1, 2), component_fourths=(Fraction(2, 1), Fraction(8, 1)))
+4/3 98/45 Witness(rectangle=Fraction(2, 3), smaller_over_larger_squared=Fraction(2, 5), component_fourths=(Fraction(8, 45), Fraction(10, 9)))
+code cell 2
+E(E−D²) must be a rational square
+code cell 3
+Ratio grid: 4032 inputs; round trips=3916; excluded=116
+Area grid: 308 inputs; inverses=4; excluded=304
+Tests run: 2; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
