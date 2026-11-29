@@ -1,0 +1,12 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+Witness(excess_side=Fraction(1, 1), square_side_component_squares=(Fraction(2, 1), Fraction(3, 1)))
+sum and quadrupled product: 5 24
+code cell 2
+(5, 16) input components must be length-incommensurable
+(3, 2) first-binomial excess side must be rational
+code cell 3
+Grid: 196 strict integer inputs; constructed=26; rejected=170
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
