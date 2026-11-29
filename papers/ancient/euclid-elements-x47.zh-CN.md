@@ -33,9 +33,9 @@ $$
 **第二步，得到两种“二项线”表示。** 若 EF 的真实长度为 $`w`$，一组两块面积的宽为
 
 $$
-\operatorname{EH}=\frac{u^2S_C}{w},\qquad
-\operatorname{HN}=\frac{u^2D_C}{w},\qquad
-\operatorname{EN}=\frac{u^2T^2}{w}.
+\mathrm{EH}=\frac{u^2S_C}{w},\qquad
+\mathrm{HN}=\frac{u^2D_C}{w},\qquad
+\mathrm{EN}=\frac{u^2T^2}{w}.
 $$
 
 这里下标 C、D 区分两次分割。由 X.22，两块中项面积贴到有理底上所得宽度都是有理线，并且各自与 EF 在长度上不可公度。由 VI.1 和 X.11，共底面积比等于宽比，面积彼此不可公度就使两宽在长度上不可公度；它们是有理线，故在平方上仍可公度。由 [X.36](euclid-elements-x36.zh-CN.md)，EN 是以 EH、HN 为项的二项线。同理，EM、MN 也给同一条 EN 的二项分解。Heath 评注把整个换元写成公共底乘相应宽；原文用矩形作实物对应。
