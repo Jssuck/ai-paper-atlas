@@ -1,0 +1,13 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+Witness(greater_squared=Fraction(5, 7), lesser_squared=Fraction(2, 7), excess_squared=Fraction(3, 7), quartic=(Fraction(1, 1), Fraction(-2, 1), Fraction(9, 49)))
+inverse: (5, 2, 3, 7)
+code cell 2
+4/9 2/5 9/25 True
+361/225 19/25 9/25 True
+code cell 3
+Grid: 15872 integer certificates; accepted=10828; rejected=5044
+Appendix: 512 exact geometric progressions
+Tests run: 2; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.

@@ -1,0 +1,6 @@
+# X.53 原典核对
+
+- [Heath 卷 III 正文 112–114 页](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/053/index.html) 从数 AB 对其两部分 AC、CB 不成平方数之比，以及辅助数 D 的条件出发。X.6 推论两次配置平方；V.22 贯通比例，从基准 E 与两个已构造项间的比逐一确认长度不通约；V.19 推论把整体对原部分换成整体对余部，定位差平方边 K；X.9 和 X.36 各管长度判定和二项线命名。独立于这个证明，与基准的长度通约两项皆否、补线与大项也不按长通约，才是类别条件。Joyce 在 [命题正文](https://mathcs.clarku.edu/~djoyce/elements/bookX/propX53.html) 结尾一处写 FG 与 A 不通约；同段前两句、希文及其他英译都指 K，不是各版几何不同。
+- [Fitzpatrick 希英本 339–341 页](https://farside.ph.utexas.edu/books/Euclid/Elements.pdf#page=339) 中正文横跨三页，p.341 正文后脚注含对应第六种余线。附引理接在脚注后另起标题。[Clay 希英对照](https://www.claymath.org/library/historical/euclid/files/elem.10.53.html) 两栏主命题均完整，英栏附引理止于末一串等比，希栏还有结果和证毕。Heath 则把附引理排在后世代数评注之后、印页 115–116。其附引理说明指出第一项结果已见 X.25，据此表示过真伪疑问，不能将疑问当作定论。
+- 引理中的 AB、BC、DG、DC、AC 指以所标两点为对角顶点的**图形**，不是同名字母的线段。以两块原正方形边为 $a,b>0$，把共同角置于原点，$A=(-a,a),C=(b,-b)$，$D=(0,a),G=(b,0)$，外方形的另两角是 $H=(-a,-b),K=(b,a)$。于是两块原方形分别是 $a^2,b^2$，新方形面积 $(a+b)^2$；两个中项矩形依次为 $ab,b(a+b)$。这是可核算的坐标解释，不是第六种构造的必经步骤。
+- [Heath 印页 114–115 评注](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/053/commentary.html) 先把和及相应正差写成一条配对二次式，另转述 Tannery 和 Cossali 的观察，并说明仅仅通过提高次数得到更多方程不增加内容。评注中的平方可在除以参考量后解释：以归一化长度表示根式和差时，其平方有有理项及一个根式项；这不等于原来的两个正长度共享有理二次最小式，也不据此认定任何一位作者的历史优先权。
