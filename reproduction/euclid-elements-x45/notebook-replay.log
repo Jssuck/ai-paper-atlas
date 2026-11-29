@@ -1,0 +1,12 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+(2, 2) Witness(component_center=Fraction(1, 1), component_offset_squared=Fraction(1, 2), rectangle_squared=Fraction(1, 2), total_quartic=(Fraction(1, 1), Fraction(-4, 1), Fraction(2, 1)))
+(Fraction(2, 3), Fraction(2, 9)) Witness(component_center=Fraction(1, 3), component_offset_squared=Fraction(1, 18), rectangle_squared=Fraction(1, 18), total_quartic=(Fraction(1, 1), Fraction(-4, 3), Fraction(2, 9)))
+code cell 2
+S²−F must not be a rational square (X.36 control)
+F must not be a rational square
+code cell 3
+Grid: 196; recovered=142; X.36 controls=26; square F=28
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
