@@ -1,0 +1,12 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+Witness(smaller=Fraction(2, 1), larger_squared=Fraction(10, 1), excess_squared=Fraction(6, 1), sum_quadratic=(Fraction(1, 1), Fraction(-4, 1), Fraction(-6, 1)), difference_quadratic=(Fraction(1, 1), Fraction(4, 1), Fraction(-6, 1)))
+(5, 2, 3, Fraction(2, 1))
+code cell 2
+(4, 3, 1, 2) both A/N and B/N must be rational nonsquares
+(4, 1, 3, 2) both A/N and B/N must be rational nonsquares
+code cell 3
+Grid: 2016 ordered inputs; accepted=1904; rejected=112
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
