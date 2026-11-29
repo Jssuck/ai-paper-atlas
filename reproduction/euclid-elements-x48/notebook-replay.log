@@ -1,0 +1,11 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+Witness(greater=Fraction(1, 1), lesser_squared=Fraction(5, 9), excess_side=Fraction(2, 3)) inverse agrees: True
+Witness(greater=Fraction(3, 2), lesser_squared=Fraction(5, 4), excess_side=Fraction(1, 1)) inverse agrees: True
+code cell 2
+lesser and greater must be incommensurable in length
+code cell 3
+Grid: 2016 ordered square representatives; constructed/recovered=1962; excluded=54
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
