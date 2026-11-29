@@ -1,0 +1,10 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(excess_length_ratio=Fraction(1, 2), smaller_component_fourth=Fraction(1, 2), larger_component_fourth=Fraction(9, 2), squared_component_ratio=Fraction(3, 1), rectangle_squared=Fraction(3, 2))
+Witness(excess_length_ratio=Fraction(1, 2), smaller_component_fourth=Fraction(1, 18), larger_component_fourth=Fraction(1, 2), squared_component_ratio=Fraction(3, 1), rectangle_squared=Fraction(1, 6))
+code cell 2
+inputs must be commensurable in square only
+code cell 3
+2016 ordered inputs: 24 accepted, 1992 rejected
+Executed 3 cells with stdlib, not a Jupyter kernel.
