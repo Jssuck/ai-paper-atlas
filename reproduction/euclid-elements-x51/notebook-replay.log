@@ -1,0 +1,11 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+Witness(larger_length=Fraction(2, 1), smaller_squared=Fraction(8, 5), excess_squared=Fraction(12, 5), sum_polynomial=(Fraction(1, 1), Fraction(-4, 1), Fraction(12, 5)))
+(5, 2, 3, Fraction(2, 1))
+code cell 2
+both area ratios must be rational nonsquares
+code cell 3
+Grid: 2016 ordered inputs; accepted=1904; rejected=112
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
