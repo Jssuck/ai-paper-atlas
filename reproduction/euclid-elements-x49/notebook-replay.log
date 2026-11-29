@@ -1,0 +1,11 @@
+Python 3.12.14
+python3 -B replay_notebook.py
+code cell 1
+Witness(smaller=Fraction(1, 1), greater_squared=Fraction(9, 5), excess_squared=Fraction(4, 5)) inverse agrees: True
+Witness(smaller=Fraction(3, 2), greater_squared=Fraction(81, 20), excess_squared=Fraction(9, 5)) inverse agrees: True
+code cell 2
+the complement must not be a rational square
+code cell 3
+Grid: 2016 ordered representatives; round trips=1962; excluded=54
+Tests run: 1; failures: 0; errors: 0
+Executed 3 cells with stdlib, not a Jupyter kernel.
