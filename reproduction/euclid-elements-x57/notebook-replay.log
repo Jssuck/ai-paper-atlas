@@ -1,0 +1,11 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(center=Fraction(3, 2), offset_squared=Fraction(7, 4), square_sum=Fraction(3, 1), rectangle_squared=Fraction(1, 2), total_square_rational_part=Fraction(3, 1), total_square_radical_radicand=Fraction(2, 1))
+Witness(center=Fraction(3, 4), offset_squared=Fraction(7, 16), square_sum=Fraction(3, 2), rectangle_squared=Fraction(1, 8), total_square_rational_part=Fraction(3, 2), total_square_radical_radicand=Fraction(1, 2))
+code cell 2
+square excess side must be incommensurable with AE
+smaller term must be incommensurable with AB
+code cell 3
+Finite grid and exact identities passed
+Executed 3 cells with stdlib, not a Jupyter kernel.
