@@ -1,0 +1,11 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Breadth(large_squared=Fraction(18, 1), small=Fraction(4, 1), excess_to_large=Fraction(1, 3)) (Fraction(2, 1), Fraction(2, 1))
+Breadth(large_squared=Fraction(25, 24), small=Fraction(1, 1), excess_to_large=Fraction(1, 5)) (Fraction(3, 2), Fraction(1, 2))
+code cell 2
+(9, 2) the large term must be incommensurable with the base
+(2, 1) the square excess side must be commensurable with the large term
+code cell 3
+forward: 448 accepted / 480; inverse: 4 accepted / 308
+Executed 3 cells with stdlib, not a Jupyter kernel.
