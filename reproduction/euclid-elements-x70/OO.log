@@ -1,0 +1,11 @@
+Python 3.12.14
+$ python3 -B -OO -m unittest -v
+test_controls (test_ratio_witness.TwoMedialsTests.test_controls) ... ok
+test_examples (test_ratio_witness.TwoMedialsTests.test_examples) ... ok
+test_independent_grid (test_ratio_witness.TwoMedialsTests.test_independent_grid) ... ok
+test_same_type_not_converse (test_ratio_witness.TwoMedialsTests.test_same_type_not_converse) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.167s
+
+OK

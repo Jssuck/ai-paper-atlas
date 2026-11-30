@@ -1,0 +1,12 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(square_sum_squared=Fraction(11, 1), rectangle_squared=Fraction(2, 1), square_gap_squared=Fraction(3, 1), normalized_gap_squared=Fraction(3, 11))
+Witness(square_sum_squared=Fraction(891, 16), rectangle_squared=Fraction(81, 8), square_gap_squared=Fraction(243, 16), normalized_gap_squared=Fraction(3, 11))
+code cell 2
+sqrt(11)+2sqrt(2) versus 2sqrt(11)+2sqrt(2)
+(32, 2) the sum and rectangle must be incommensurable
+(Fraction(32, 3), 2) the component squares must be incommensurable
+code cell 3
+2016 inputs: 1486 accepted, 530 rejected; 237 valid with square D; 5944 rescalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
