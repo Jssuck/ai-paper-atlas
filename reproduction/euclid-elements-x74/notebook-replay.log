@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+positive remainder square coefficients: (Fraction(-4, 1), Fraction(3, 1))
+polynomial coefficients: (Fraction(1, 1), Fraction(8, 1), Fraction(-2, 1))
+radical conjugate and positive-sum-square checks: (Fraction(0, 1), Fraction(0, 1)) (Fraction(64, 1), Fraction(48, 1))
+Witness(d=2, sum_coefficient=Fraction(27, 4), rectangle=Fraction(9, 2))
+code cell 2
+3 the rectangle must be rational
+4 lengths must be commensurable in square only
+code cell 3
+1800 input triples: 74 admitted, 1726 rejected; 296 rational scalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
