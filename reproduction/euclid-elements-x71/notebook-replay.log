@@ -1,0 +1,12 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+(3, 5) Witness(width_order=1, side_type='binomial', provenance='X.54', gap_to_greater_squared=Fraction(4, 9)) Witness(width_order=1, side_type='binomial', provenance='X.54', gap_to_greater_squared=Fraction(4, 9))
+(3, 2) Witness(width_order=4, side_type='major', provenance='X.57', gap_to_greater_squared=Fraction(7, 9)) Witness(width_order=4, side_type='major', provenance='X.57', gap_to_greater_squared=Fraction(7, 9))
+(1, Fraction(4, 3)) Witness(width_order=2, side_type='first bimedial', provenance='X.55', gap_to_greater_squared=Fraction(1, 4)) Witness(width_order=2, side_type='first bimedial', provenance='X.55', gap_to_greater_squared=Fraction(1, 4))
+(1, 2) Witness(width_order=5, side_type='side of rational plus medial area', provenance='X.58', gap_to_greater_squared=Fraction(1, 2)) Witness(width_order=5, side_type='side of rational plus medial area', provenance='X.58', gap_to_greater_squared=Fraction(1, 2))
+code cell 2
+the second area must be medial
+code cell 3
+input representations=2048; width counts incl. rejected 0: {0: 200, 1: 78, 2: 16, 4: 1006, 5: 748}; uniform scalings=7392
+Executed 3 cells with stdlib, not a Jupyter kernel.
