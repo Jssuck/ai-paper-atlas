@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+(Fraction(32, 1), Fraction(24, 1)) (Fraction(3, 4), Fraction(1, 4))
+polynomial key: (Fraction(-112, 1), Fraction(64, 1)) recovered radicands: (Fraction(32, 1), Fraction(24, 1))
+code cell 2
+(50, 32) the applied areas must be incommensurable
+(5, 2) the component squares must be commensurable
+(18, 16) both applied areas must be medial
+(5, 5) require 0 < U < T
+code cell 3
+2016 integer pairs: 24 admitted, 1992 rejected, 24 distinct keys
+Executed 3 cells with stdlib, not a Jupyter kernel.
