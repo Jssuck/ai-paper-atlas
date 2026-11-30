@@ -1,0 +1,11 @@
+Python 3.12.14
+$ python3 -B -m unittest -v
+test_bounded_independent_oracle (test_ratio_witness.FifthBinomialTests.test_bounded_independent_oracle) ... ok
+test_controls (test_ratio_witness.FifthBinomialTests.test_controls) ... ok
+test_examples_and_rational_scaling (test_ratio_witness.FifthBinomialTests.test_examples_and_rational_scaling) ... ok
+test_forward_examples_and_exclusions (test_ratio_witness.FifthBinomialTests.test_forward_examples_and_exclusions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+OK

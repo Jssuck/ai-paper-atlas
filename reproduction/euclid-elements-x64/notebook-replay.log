@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(sum_squared=Fraction(2, 1), difference_squared=Fraction(1, 1), rectangle=Fraction(1, 2), ratio_rational_part=Fraction(3, 1), ratio_radical_radicand=Fraction(8, 1))
+Witness(sum_squared=Fraction(2, 1), difference_squared=Fraction(1, 1), rectangle=Fraction(1, 2), ratio_rational_part=Fraction(3, 1), ratio_radical_radicand=Fraction(8, 1))
+Witness(sum_squared=Fraction(1, 2), difference_squared=Fraction(1, 4), rectangle=Fraction(1, 4), ratio_rational_part=Fraction(3, 1), ratio_radical_radicand=Fraction(8, 1))
+code cell 2
+(9, 8) the sum of component squares must be medial
+(12, 3) the component squares must be incommensurable
+(3, 1) the component rectangle must be rational
+code cell 3
+308 pairs: 276 accepted, 32 rejected
+Executed 3 cells with stdlib, not a Jupyter kernel.
