@@ -1,12 +1,12 @@
 # AI Paper Atlas · AI 论文历史精读
 
-最新补读：[《几何原本》X.66：为什么按有理比例缩放，不会改变二项线的类别？](papers/ancient/euclid-elements-x66.zh-CN.md)。用三个比值核对有理缩放，并展示同种别不能反推通约，见[教学复现与实跑日志](reproduction/euclid-elements-x66/README.md)、[原典记录](reproduction/euclid-elements-x66/source-review.zh-CN.md)和[独立技术核对](reproduction/euclid-elements-x66/technical-review.zh-CN.md)。
+最新补读：[《几何原本》X.67：为什么有理倍数保留双中项线的阶别？](papers/ancient/euclid-elements-x67.zh-CN.md)。从分项比例推出矩形面积通约，并展示同阶不能反推按长通约，见[教学复现与实跑日志](reproduction/euclid-elements-x67/README.md)、[原典记录](reproduction/euclid-elements-x67/source-review.zh-CN.md)和[独立技术核对](reproduction/euclid-elements-x67/technical-review.zh-CN.md)。
 
 从人工智能的思想与数学前史出发，沿时间线逐篇阅读、解释和核验研究文献。目标是对不同方向、作者与影响力的论文采用一致的阅读标准，而非只整理名作。
 
 ## 当前状态
 
-**持续精读阶段。** 深读 v2 标准已确认。已启用每小时定时推进：同一时间只处理一篇；研究、复现或核验超过一个周期时，继续该篇，后续论文顺延，不补发追赶。完成核验后逐篇公开发布。当前论文阶段见 [进度记录](workflow/progress.json)。这不是每小时必定完成一篇的承诺，也不表示某一年代文献已被穷尽。
+**持续精读阶段。** 按篇串行推进：每篇完成研究、复现、独立核对和远端核验后，再接续下一篇。当前论文阶段见 [进度记录](workflow/progress.json)。这不是固定频率的发布承诺，也不表示某一年代文献已被穷尽。
 
 各篇附件段落中“后章未完成”等表述，限定于该篇阅读单元和发布时点，不是当前全仓状态；最新完成项目以本目录和进度记录为准。
 
@@ -480,6 +480,7 @@
 | 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.64 精读](papers/ancient/euclid-elements-x64.zh-CN.md) | AI 数学前史补读：有理与中面积之和的边、第五种二项宽与逆构造 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
 | 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.65 精读](papers/ancient/euclid-elements-x65.zh-CN.md) | AI 数学前史补读：两中面积之和的边、第六种二项宽与逆构造 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
 | 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.66 精读](papers/ancient/euclid-elements-x66.zh-CN.md) | AI 数学前史补读：二项线六型、有理缩放与通约不变量 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
+| 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.67 精读](papers/ancient/euclid-elements-x67.zh-CN.md) | AI 数学前史补读：双中项线、有理缩放与矩形面积分类 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
 | 1690（首版题名印年） | [Locke理解论II.XI精读](papers/1690/locke-understanding-ii11.zh-CN.md) | AI认知前史回填：辨别、比较、组合、抽象与能力归属的证据 | 深读v1 · 完整68–72五页、17节及两项正式勘误 |
 | 1710（实际首版） | [Berkeley原理导论精读](papers/1710/berkeley-principles-introduction.zh-CN.md) | AI表征与推理前史回填：一般符号、证明依赖、定义及语言作用 | 深读v1 · 完整1–39页、25节与版本边界 |
 | 1768（原信署1761-02-14） | [Euler第CII信精读](papers/1768/euler-letter-cii.zh-CN.md) | AI前史回填：一般观念、四类命题与圆域表示 | 深读v1 · 完整书信章节95–100及六图块 |
