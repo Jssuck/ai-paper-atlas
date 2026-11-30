@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(sum_squared=Fraction(3, 1), difference_squared=Fraction(1, 1), rectangle_squared=Fraction(1, 2), ratio_rational_part=Fraction(2, 1), ratio_radical_radicand=Fraction(3, 1))
+Witness(sum_squared=Fraction(3, 4), difference_squared=Fraction(1, 4), rectangle_squared=Fraction(1, 8), ratio_rational_part=Fraction(2, 1), ratio_radical_radicand=Fraction(3, 1))
+code cell 2
+(4, 3) both input lengths must be incommensurable with AB
+(3, 1) both input lengths must be incommensurable with AB
+(50, 32) input lengths must be commensurable in square only
+(32, 24) square excess side must be incommensurable with AE
+code cell 3
+2016 pairs: 1486 accepted, 530 rejected
+Executed 3 cells with stdlib, not a Jupyter kernel.
