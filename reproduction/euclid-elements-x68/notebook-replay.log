@@ -1,0 +1,11 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(square_sum=Fraction(3, 1), rectangle_squared=Fraction(1, 2), square_gap_squared=Fraction(7, 1))
+Witness(square_sum=Fraction(27, 4), rectangle_squared=Fraction(81, 32), square_gap_squared=Fraction(567, 16))
+code cell 2
+whole square: 3 + sqrt(2)
+whole square: 3 + sqrt(6)
+code cell 3
+196 inputs: 142 accepted, 54 rejected; 568 rescalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
