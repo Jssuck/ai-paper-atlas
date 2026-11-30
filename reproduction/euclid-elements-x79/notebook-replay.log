@@ -1,0 +1,14 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+square encoding (S,C): (Fraction(3, 1), Fraction(8, 1))
+recovered squared whole and annex: (Fraction(2, 1), Fraction(1, 1))
+same encoding comparison: True
+code cell 2
+difference: 1
+(2, 1) require commensurability in square only
+difference: 1
+(3, 2) require commensurability in square only
+code cell 3
+2016 input pairs: 1958 admitted, 58 excluded, 1958 distinct keys
+Executed 3 cells with stdlib, not a Jupyter kernel.
