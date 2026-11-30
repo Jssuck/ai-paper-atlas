@@ -1,0 +1,14 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(square_sum_squared=Fraction(5, 1), twice_rectangle_squared=Fraction(2, 1), square_gap_squared=Fraction(3, 1), normalized_gap_squared=Fraction(3, 5)) (Fraction(1, 1), Fraction(0, 1), Fraction(-14, 1), Fraction(0, 1), Fraction(9, 1))
+inverse: Witness(square_sum_squared=Fraction(5, 1), twice_rectangle_squared=Fraction(2, 1), square_gap_squared=Fraction(3, 1), normalized_gap_squared=Fraction(3, 5))
+ordered component radicands: (Fraction(5, 1), Fraction(3, 1))
+positive remainder branch: (Fraction(0, 1), Fraction(0, 1))
+code cell 2
+(32, 24) the component squares must be incommensurable
+(18, 8) the square sum and doubled rectangle must be incommensurable
+(5, 5) require 0 < U < T
+code cell 3
+2016 inputs: 1486 admitted, 530 rejected; 1486 distinct keys, 5944 rational scalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
