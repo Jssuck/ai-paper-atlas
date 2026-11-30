@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(square_sum_squared=Fraction(5, 1), twice_rectangle=Fraction(1, 1), square_gap_squared=Fraction(4, 1), normalized_gap_squared=Fraction(4, 5)) (Fraction(1, 1), Fraction(2, 1), Fraction(-4, 1))
+exact evaluations at sqrt(5)-1 and -sqrt(5)-1: (Fraction(0, 1), Fraction(0, 1)) (Fraction(0, 1), Fraction(0, 1))
+Witness(square_sum_squared=Fraction(405, 16), twice_rectangle=Fraction(9, 4), square_gap_squared=Fraction(81, 4), normalized_gap_squared=Fraction(4, 5))
+code cell 2
+(9, 2) the sum of component squares must be medial
+(Fraction(4, 3), 1) the component squares must be incommensurable
+(1, 1) require q > 0 and T > q²
+code cell 3
+308 inputs: 276 admitted, 32 rejected; 39 admitted with square D; 1104 rational scalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
