@@ -1,0 +1,10 @@
+Python 3.12.14
+$ python3 -B -O -m unittest -v
+test_controls (test_ratio_witness.AnnexTests.test_controls) ... ok
+test_example_and_scale (test_ratio_witness.AnnexTests.test_example_and_scale) ... ok
+test_independent_grid (test_ratio_witness.AnnexTests.test_independent_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.032s
+
+OK

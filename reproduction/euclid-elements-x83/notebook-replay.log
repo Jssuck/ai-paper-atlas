@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(square_sum_squared=Fraction(13, 1), twice_rectangle=Fraction(2, 1), square_gap_squared=Fraction(9, 1), normalized_gap_squared=Fraction(9, 13)) (Fraction(1, 1), Fraction(4, 1), Fraction(-9, 1)) (Fraction(13, 1), Fraction(9, 1))
+inverse: Witness(square_sum_squared=Fraction(13, 1), twice_rectangle=Fraction(2, 1), square_gap_squared=Fraction(9, 1), normalized_gap_squared=Fraction(9, 13))
+exact substitution: (Fraction(0, 1), Fraction(0, 1))
+code cell 2
+(18, 4) the component squares must be incommensurable
+(9, 2) the sum of component squares must be medial
+(4, 2) require q > 0 and T > q²
+code cell 3
+308 inputs: 276 admitted, 32 rejected; 276 distinct keys, 39 with square D
+Executed 3 cells with stdlib, not a Jupyter kernel.
