@@ -1,0 +1,10 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Breadth(large_squared=Fraction(32, 3), small_squared=Fraction(8, 1), excess_to_large=Fraction(1, 2)) (Fraction(3, 1), Fraction(2, 1))
+Breadth(large_squared=Fraction(25, 12), small_squared=Fraction(2, 1), excess_to_large=Fraction(1, 5)) (Fraction(3, 2), Fraction(1, 2))
+code cell 2
+both component lengths must be medial
+code cell 3
+forward: 128 accepted / 240; inverse: 24 accepted / 2016
+Executed 3 cells with stdlib, not a Jupyter kernel.
