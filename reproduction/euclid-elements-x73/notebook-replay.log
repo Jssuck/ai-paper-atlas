@@ -1,0 +1,11 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(S=Fraction(3, 1), P=Fraction(2, 1), constant=Fraction(1, 1)) (Fraction(1, 1), Fraction(-6, 1), Fraction(1, 1))
+evaluate at 3−2√2 and 3+2√2: (Fraction(0, 1), Fraction(0, 1)) (Fraction(0, 1), Fraction(0, 1))
+Witness(S=Fraction(27, 4), P=Fraction(81, 8), constant=Fraction(81, 16))
+code cell 2
+given lengths must be commensurable in square only
+code cell 3
+2016 ordered pairs: 1958 accepted, 58 rejected; 7832 rational scalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
