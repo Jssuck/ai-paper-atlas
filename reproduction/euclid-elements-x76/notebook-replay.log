@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(square_sum=Fraction(3, 1), rectangle_squared=Fraction(1, 2), square_gap_squared=Fraction(7, 1)) (Fraction(1, 1), Fraction(-6, 1), Fraction(7, 1))
+exact evaluations at S±2sqrt(P): (Fraction(0, 1), Fraction(0, 1)) (Fraction(0, 1), Fraction(0, 1))
+Witness(square_sum=Fraction(27, 4), rectangle_squared=Fraction(81, 32), square_gap_squared=Fraction(567, 16))
+code cell 2
+(3, 1) the rectangle must be medial
+(3, 2) the component squares must be incommensurable
+(2, 1) require S > 0 and 0 < 4p < S²
+code cell 3
+196 inputs: 142 admitted, 54 rejected; 568 rational scalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
