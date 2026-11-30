@@ -1,0 +1,12 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(T=Fraction(32, 1), P=Fraction(6, 1)) (Fraction(1, 1), Fraction(0, 1), Fraction(-112, 1), Fraction(0, 1), Fraction(64, 1))
+evaluate at sqrt(T)-2sqrt(P): (Fraction(0, 1), Fraction(0, 1))
+Witness(T=Fraction(162, 1), P=Fraction(243, 8))
+code cell 2
+2 the rectangle must be medial
+4 lengths must be commensurable in square only
+code cell 3
+1800 input triples: 1046 admitted, 754 rejected; 4184 rational scalings
+Executed 3 cells with stdlib, not a Jupyter kernel.
