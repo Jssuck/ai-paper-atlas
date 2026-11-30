@@ -1,0 +1,13 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Witness(annex=Fraction(5, 1), whole_squared=Fraction(45, 1), gap_squared=Fraction(20, 1), canonical_labels=(3, 2)) (Fraction(1, 1), Fraction(10, 1), Fraction(-20, 1))
+inverse: Witness(annex=Fraction(5, 1), whole_squared=Fraction(45, 1), gap_squared=Fraction(20, 1), canonical_labels=(3, 2))
+alternate labels: True
+rational scaling: Witness(annex=Fraction(15, 2), whole_squared=Fraction(405, 4), gap_squared=Fraction(45, 1), canonical_labels=(3, 2))
+code cell 2
+label squares must have nonsquare difference
+the normalized square gap must be a rational square
+code cell 3
+2016 label pairs: 1962 admitted, 54 rejected; 1241 distinct reduced labels
+Executed 3 cells with stdlib, not a Jupyter kernel.
