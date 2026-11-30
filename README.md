@@ -1,6 +1,6 @@
 # AI Paper Atlas · AI 论文历史精读
 
-最新补读：[《几何原本》X.67：为什么有理倍数保留双中项线的阶别？](papers/ancient/euclid-elements-x67.zh-CN.md)。从分项比例推出矩形面积通约，并展示同阶不能反推按长通约，见[教学复现与实跑日志](reproduction/euclid-elements-x67/README.md)、[原典记录](reproduction/euclid-elements-x67/source-review.zh-CN.md)和[独立技术核对](reproduction/euclid-elements-x67/technical-review.zh-CN.md)。
+最新补读：[《几何原本》X.68：为什么按长通约的新线仍是大无理线？](papers/ancient/euclid-elements-x68.zh-CN.md)。同步追踪平方比、平方和及中项矩形，并用精确反例区分同类与通约，见[教学复现与实跑日志](reproduction/euclid-elements-x68/README.md)、[原典记录](reproduction/euclid-elements-x68/source-review.zh-CN.md)和[独立技术核对](reproduction/euclid-elements-x68/technical-review.zh-CN.md)。
 
 从人工智能的思想与数学前史出发，沿时间线逐篇阅读、解释和核验研究文献。目标是对不同方向、作者与影响力的论文采用一致的阅读标准，而非只整理名作。
 
@@ -481,6 +481,7 @@
 | 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.65 精读](papers/ancient/euclid-elements-x65.zh-CN.md) | AI 数学前史补读：两中面积之和的边、第六种二项宽与逆构造 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
 | 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.66 精读](papers/ancient/euclid-elements-x66.zh-CN.md) | AI 数学前史补读：二项线六型、有理缩放与通约不变量 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
 | 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.67 精读](papers/ancient/euclid-elements-x67.zh-CN.md) | AI 数学前史补读：双中项线、有理缩放与矩形面积分类 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
+| 约公元前 300 年（作品年代范围；实读 Heath 1908 与 Fitzpatrick 希英本） | [《几何原本》X.68 精读](papers/ancient/euclid-elements-x68.zh-CN.md) | AI 数学前史补读：大无理线、有理缩放与精确判据 | 深读 v1 · 含逐步证明、精确复现和独立核对 |
 | 1690（首版题名印年） | [Locke理解论II.XI精读](papers/1690/locke-understanding-ii11.zh-CN.md) | AI认知前史回填：辨别、比较、组合、抽象与能力归属的证据 | 深读v1 · 完整68–72五页、17节及两项正式勘误 |
 | 1710（实际首版） | [Berkeley原理导论精读](papers/1710/berkeley-principles-introduction.zh-CN.md) | AI表征与推理前史回填：一般符号、证明依赖、定义及语言作用 | 深读v1 · 完整1–39页、25节与版本边界 |
 | 1768（原信署1761-02-14） | [Euler第CII信精读](papers/1768/euler-letter-cii.zh-CN.md) | AI前史回填：一般观念、四类命题与圆域表示 | 深读v1 · 完整书信章节95–100及六图块 |
