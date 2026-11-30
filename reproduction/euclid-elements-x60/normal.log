@@ -1,0 +1,11 @@
+Python 3.12.14
+$ python3 -B -m unittest -v
+test_controls (test_ratio_witness.FirstBinomialTests.test_controls) ... ok
+test_examples (test_ratio_witness.FirstBinomialTests.test_examples) ... ok
+test_independent_forward_grid (test_ratio_witness.FirstBinomialTests.test_independent_forward_grid) ... ok
+test_independent_inverse_grid (test_ratio_witness.FirstBinomialTests.test_independent_inverse_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.033s
+
+OK

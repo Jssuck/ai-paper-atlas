@@ -1,0 +1,6 @@
+# X.60 原典核对
+
+- [Heath 卷 III 正文印页 132–134](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/060/) 把二项线 AB 的平方施于有理线 DE，以长方形的宽 DG 为输出。按面积分块，DH、KL 分别等于输入两项的平方，MF 等于双倍交叉矩形。X.20 从有理主块得到与 DE 按长通约的 DM；X.22 从中面积余块得到不按长通约的 MG；X.13 和 X.36 先判两段仅平方通约、整宽为二项线，再证明为第一种。
+- 证明后段有两种性质不同的引理。原输入两项围成的矩形是两平方的中比例，Heath 指向 [X.53 后的附引理](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/053/commentary.html#lemma)，[Joyce](https://mathcs.clarku.edu/~djoyce/elements/bookX/propX60.html) 指向 X.54 正文前的同一引理；VI.1 与 VI.17 随后把面积的比例转成中段面积条件。比较 DM 和 MG 的严格大小时，则使用 [Heath 列在 X.59 之后](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/059/commentary.html) 而 Joyce 列在 X.60 主命题之前的不等式引理。两条引理不要互换。
+- X.17 在这里从通约分割、四分之一面积条件推出差平方边与大项按长通约，正和 X.54 利用它的方向相对。第一种的定义还要求大项本身与 DE 按长通约。 [Fitzpatrick 希英本印页 350–352](https://farside.ph.utexas.edu/Books/Euclid/Elements.pdf#page=350) 脚注把本命题和 X.54 放在一起读；[Clay 希英对照](https://www.claymath.org/library/historical/euclid/files/elem.10.60.html) 的希栏明确归类并证毕，英栏结束于大项与 DE 按长通约，未收入最后归类句。
+- [Heath 印页 134–135 的评注](https://geometor.github.io/euclid/heath/volume_III/book_x/propositions/060/commentary.html) 另按面积除以给定底边的方式写出现代式，并把证明区分为先认出二项线、再证明第一种。这段现代代数不属于古证。

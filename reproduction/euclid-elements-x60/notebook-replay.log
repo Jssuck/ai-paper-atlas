@@ -1,0 +1,10 @@
+Python 3.12.14
+$ python3 -B replay_notebook.py
+code cell 1
+Breadth(rational_part=Fraction(5, 1), small_square=Fraction(24, 1), excess_side=Fraction(1, 1)) (Fraction(3, 1), Fraction(2, 1))
+Breadth(rational_part=Fraction(5, 4), small_square=Fraction(3, 2), excess_side=Fraction(1, 4)) (Fraction(3, 4), Fraction(1, 2))
+code cell 2
+the square excess must be a rational square
+code cell 3
+forward: 1958 accepted / 2016; inverse: 26 accepted / 196
+Executed 3 cells with stdlib, not a Jupyter kernel.
